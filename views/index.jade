@@ -1,0 +1,422 @@
+extends layout
+
+block content
+  .container
+    h1= title
+    p Record and replay web page interactions using Playwright
+
+    .section
+      h2 Record Actions (Using Playwright Codegen)
+      p.info-text A browser window will open with Playwright Inspector. Perform your actions, then close the browser window to stop recording.
+      .form-group
+        label(for='recordUrl') Website URL:
+        input#recordUrl(type='text', placeholder='https://example.com', value='https://example.com')
+      .button-group
+        button#startRecord.btn.btn-primary Start Recording
+        button#stopRecord.btn.btn-danger(disabled) Stop & Get Actions
+        button#saveRecord.btn.btn-success(disabled) Save Recording
+
+      .form-group.save-section(style='display:none;')
+        label(for='filename') Filename:
+        input#filename(type='text', placeholder='my-recording')
+        button#confirmSave.btn.btn-success Confirm Save
+
+    .section
+      h2 Recorded Actions
+      #actionsCount Actions: 0
+      .button-group
+        button#addLoginStep.btn.btn-primary Add Login Step
+      pre#actionsDisplay
+
+      #loginModal.modal(style='display:none;')
+        .modal-content
+          h3 Add Login Credentials
+          .form-group
+            label Username Selector:
+            input#loginUsernameSelector(type='text', placeholder='#username or [name="username"]')
+          .form-group
+            label Username Value:
+            input#loginUsernameValue(type='text', placeholder='your-username')
+          .form-group
+            label Password Selector:
+            input#loginPasswordSelector(type='text', placeholder='#password or [name="password"]')
+          .form-group
+            label Password Value:
+            input#loginPasswordValue(type='password', placeholder='your-password')
+          .form-group
+            label Submit Button Selector:
+            input#loginSubmitSelector(type='text', placeholder='#submit or button[type="submit"]')
+          .form-group
+            label Insert After Action # (0 = beginning):
+            input#loginInsertPosition(type='number', value='1', min='0')
+          .button-group
+            button#confirmLogin.btn.btn-success Add Login
+            button#cancelLogin.btn Cancel
+
+    .section
+      h2 Replay Recording
+      .form-group
+        label(for='replayFilename') Recording Name:
+        select#replayFilename
+          option(value='') -- Select Recording --
+      .form-group
+        label
+          input#headlessMode(type='checkbox')
+          |  Headless Mode
+      .form-group
+        label(for='slowMo') Slow Motion (ms):
+        input#slowMo(type='number', value='500', min='0', max='2000')
+      button#replayBtn.btn.btn-primary Replay
+
+    .section
+      h2 Replay Results
+      pre#replayResults
+
+  style.
+    .container {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+    .info-text {
+      background: #e3f2fd;
+      padding: 10px;
+      border-radius: 4px;
+      border-left: 4px solid #2196f3;
+      margin: 10px 0;
+      font-size: 14px;
+    }
+    .section {
+      margin: 30px 0;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: #f9f9f9;
+    }
+    h1 {
+      color: #333;
+    }
+    h2 {
+      color: #555;
+      margin-top: 0;
+    }
+    .form-group {
+      margin: 15px 0;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    input[type='text'], input[type='number'], select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    .button-group {
+      display: flex;
+      gap: 10px;
+      margin: 15px 0;
+    }
+    .btn {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    .btn-primary {
+      background: #007bff;
+      color: white;
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: #0056b3;
+    }
+    .btn-danger {
+      background: #dc3545;
+      color: white;
+    }
+    .btn-danger:hover:not(:disabled) {
+      background: #c82333;
+    }
+    .btn-success {
+      background: #28a745;
+      color: white;
+    }
+    .btn-success:hover:not(:disabled) {
+      background: #218838;
+    }
+    pre {
+      background: #fff;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      overflow-x: auto;
+      max-height: 300px;
+    }
+    #actionsCount {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .modal {
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-content {
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      max-width: 500px;
+      width: 90%;
+    }
+    .modal-content h3 {
+      margin-top: 0;
+    }
+
+  script.
+    let isRecording = false;
+    let currentActions = [];
+
+    // Load recordings on page load
+    async function loadRecordings() {
+      try {
+        const response = await fetch('/api/recordings');
+        const data = await response.json();
+
+        const select = document.getElementById('replayFilename');
+        select.innerHTML = '<option value="">-- Select Recording --</option>';
+
+        if (data.success && data.recordings.length > 0) {
+          data.recordings.forEach(name => {
+            const option = document.createElement('option');
+            option.value = name;
+            option.textContent = name;
+            select.appendChild(option);
+          });
+        }
+      } catch (error) {
+        console.error('Error loading recordings:', error);
+      }
+    }
+
+    // Start recording
+    document.getElementById('startRecord').addEventListener('click', async () => {
+      const url = document.getElementById('recordUrl').value;
+
+      if (!url) {
+        alert('Please enter a URL');
+        return;
+      }
+
+      try {
+        const response = await fetch('/api/record/start', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ url })
+        });
+
+        const data = await response.json();
+
+        if (data.success) {
+          isRecording = true;
+          document.getElementById('startRecord').disabled = true;
+          document.getElementById('stopRecord').disabled = false;
+          document.getElementById('recordUrl').disabled = true;
+          alert(data.message || 'Recording started! A browser window with Playwright Inspector will open. Perform your actions, then click "Stop & Get Actions" button or close the browser window.');
+        } else {
+          alert('Error: ' + data.error);
+        }
+      } catch (error) {
+        alert('Error: ' + error.message);
+      }
+    });
+
+    // Stop recording
+    document.getElementById('stopRecord').addEventListener('click', async () => {
+      try {
+        const response = await fetch('/api/record/stop', {
+          method: 'POST'
+        });
+
+        const data = await response.json();
+
+        if (data.success) {
+          isRecording = false;
+          currentActions = data.actions;
+          document.getElementById('startRecord').disabled = false;
+          document.getElementById('stopRecord').disabled = true;
+          document.getElementById('saveRecord').disabled = false;
+          document.getElementById('recordUrl').disabled = false;
+          displayActions(data.actions);
+          alert(`Recording stopped! ${data.count} actions recorded.`);
+        } else {
+          alert('Error: ' + data.error);
+        }
+      } catch (error) {
+        alert('Error: ' + error.message);
+      }
+    });
+
+    // Save recording
+    document.getElementById('saveRecord').addEventListener('click', () => {
+      document.querySelector('.save-section').style.display = 'block';
+    });
+
+    document.getElementById('confirmSave').addEventListener('click', async () => {
+      const filename = document.getElementById('filename').value;
+
+      if (!filename) {
+        alert('Please enter a filename');
+        return;
+      }
+
+      try {
+        // Save the modified actions instead of server-side actions
+        const response = await fetch('/api/record/save-custom', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ filename, actions: currentActions })
+        });
+
+        const data = await response.json();
+
+        if (data.success) {
+          alert(data.message);
+          document.querySelector('.save-section').style.display = 'none';
+          document.getElementById('filename').value = '';
+          document.getElementById('saveRecord').disabled = true;
+          loadRecordings();
+        } else {
+          alert('Error: ' + data.error);
+        }
+      } catch (error) {
+        alert('Error: ' + error.message);
+      }
+    });
+
+    // Replay recording
+    document.getElementById('replayBtn').addEventListener('click', async () => {
+      const filename = document.getElementById('replayFilename').value;
+      const headless = document.getElementById('headlessMode').checked;
+      const slowMo = parseInt(document.getElementById('slowMo').value);
+
+      if (!filename) {
+        alert('Please select a recording');
+        return;
+      }
+
+      document.getElementById('replayBtn').disabled = true;
+      document.getElementById('replayResults').textContent = 'Replaying...';
+
+      try {
+        const response = await fetch('/api/replay', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ filename, headless, slowMo })
+        });
+
+        const data = await response.json();
+
+        if (data.success) {
+          document.getElementById('replayResults').textContent = JSON.stringify(data, null, 2);
+          alert(data.message);
+        } else {
+          document.getElementById('replayResults').textContent = 'Error: ' + data.error;
+          alert('Error: ' + data.error);
+        }
+      } catch (error) {
+        document.getElementById('replayResults').textContent = 'Error: ' + error.message;
+        alert('Error: ' + error.message);
+      } finally {
+        document.getElementById('replayBtn').disabled = false;
+      }
+    });
+
+    // Not needed for codegen - actions are retrieved when stopped
+
+    // Display actions
+    function displayActions(actions) {
+      document.getElementById('actionsCount').textContent = `Actions: ${actions.length}`;
+      document.getElementById('actionsDisplay').textContent = JSON.stringify(actions, null, 2);
+    }
+
+    // Add Login Step
+    document.getElementById('addLoginStep').addEventListener('click', () => {
+      document.getElementById('loginModal').style.display = 'flex';
+    });
+
+    document.getElementById('cancelLogin').addEventListener('click', () => {
+      document.getElementById('loginModal').style.display = 'none';
+    });
+
+    document.getElementById('confirmLogin').addEventListener('click', () => {
+      const usernameSelector = document.getElementById('loginUsernameSelector').value;
+      const usernameValue = document.getElementById('loginUsernameValue').value;
+      const passwordSelector = document.getElementById('loginPasswordSelector').value;
+      const passwordValue = document.getElementById('loginPasswordValue').value;
+      const submitSelector = document.getElementById('loginSubmitSelector').value;
+      const position = parseInt(document.getElementById('loginInsertPosition').value);
+
+      if (!usernameSelector || !usernameValue || !passwordSelector || !passwordValue) {
+        alert('Please fill all required fields');
+        return;
+      }
+
+      const loginSteps = [
+        {
+          type: 'fill',
+          selector: usernameSelector,
+          value: usernameValue,
+          timestamp: Date.now()
+        },
+        {
+          type: 'fill',
+          selector: passwordSelector,
+          value: passwordValue,
+          timestamp: Date.now() + 1
+        }
+      ];
+
+      if (submitSelector) {
+        loginSteps.push({
+          type: 'click',
+          selector: submitSelector,
+          timestamp: Date.now() + 2
+        });
+      }
+
+      // Insert login steps at specified position
+      currentActions.splice(position, 0, ...loginSteps);
+      displayActions(currentActions);
+
+      // Close modal
+      document.getElementById('loginModal').style.display = 'none';
+
+      // Clear form
+      document.getElementById('loginUsernameSelector').value = '';
+      document.getElementById('loginUsernameValue').value = '';
+      document.getElementById('loginPasswordSelector').value = '';
+      document.getElementById('loginPasswordValue').value = '';
+      document.getElementById('loginSubmitSelector').value = '';
+
+      alert('Login steps added! Make sure to save your recording.');
+    });
+
+    // Load recordings on page load
+    loadRecordings();

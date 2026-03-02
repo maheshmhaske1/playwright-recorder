@@ -1,0 +1,97 @@
+[
+  {
+    "type": "navigate",
+    "url": "https://ibqwjb-dev1.fa.ocs.oraclecloud.com",
+    "timestamp": 1772436187782
+  },
+  {
+    "type": "navigate",
+    "url": "https://ibqwjb-dev1.fa.ocs.oraclecloud.com/fscmUI/faces/AtkHomePageWelcome?_afrLoop=28373784109521364&_afrWindowMode=0&_afrWindowId=null&_adf.ctrl-state=6ohpli446_1&_afrFS=16&_afrMT=screen&_afrMFW=1280&_afrMFH=720&_afrMFDW=1280&_afrMFDH=720&_afrMFC=8&_afrMFCI=0&_afrMFM=0&_afrMFR=96&_afrMFG=0&_afrMFS=0&_afrMFO=0&_adf.no-new-window-redirect=true",
+    "timestamp": 1772436215258
+  },
+  {
+    "type": "navigate",
+    "url": "https://ibqwjb-dev1.fa.ocs.oraclecloud.com/fscmUI/faces/AtkHomePageWelcome?_adf.ctrl-state=6ohpli446_1&_adf.no-new-window-redirect=true&_afrLoop=28373805900273764&_afrWindowMode=2&_afrWindowId=null&_afrFS=16&_afrMT=screen&_afrMFW=1280&_afrMFH=720&_afrMFDW=1280&_afrMFDH=720&_afrMFC=8&_afrMFCI=0&_afrMFM=0&_afrMFR=96&_afrMFG=0&_afrMFS=0&_afrMFO=0",
+    "timestamp": 1772436215983
+  },
+  {
+    "type": "navigate",
+    "url": "https://ibqwjb-dev1.fa.ocs.oraclecloud.com/fscmUI/faces/FuseWelcome?_adf.ctrl-state=6ohpli446_5&fnd=%3B%3B%3B%3Bfalse%3B256%3B%3B%3B&_afrLoop=28373810084591241",
+    "timestamp": 1772436220923
+  },
+  {
+    "type": "click",
+    "selector": "div#clusters-right-nav > svg > path:nth-of-type(4)",
+    "timestamp": 1772436226755
+  },
+  {
+    "type": "click",
+    "selector": "div#clusters-right-nav > svg > path:nth-of-type(4)",
+    "timestamp": 1772436227819
+  },
+  {
+    "type": "click",
+    "selector": "div#clusters-right-nav > svg > path:nth-of-type(4)",
+    "timestamp": 1772436228971
+  },
+  {
+    "type": "click",
+    "selector": "#groupNode_payables",
+    "text": "Payables",
+    "timestamp": 1772436230756
+  },
+  {
+    "type": "click",
+    "selector": "#itemNode_payables_payables_invoices_0",
+    "text": "Invoices",
+    "timestamp": 1772436232137
+  },
+  {
+    "type": "click",
+    "selector": "#pt1:_FOr1:1:_FONSr2:0:_FOTsdiitemNode_InvoiceWorkbench_FndTasksList::icon",
+    "text": "",
+    "timestamp": 1772436238772
+  },
+  {
+    "type": "click",
+    "selector": "#pt1:_FOr1:1:_FONSr2:0:_FOTRaT:0:RAtl1",
+    "text": "Create Invoice",
+    "timestamp": 1772436242089
+  },
+  {
+    "type": "click",
+    "selector": "#pt1:_FOr1:1:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::content",
+    "text": "",
+    "timestamp": 1772436248588
+  },
+  {
+    "type": "fill",
+    "selector": "#pt1:_FOr1:1:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::content",
+    "value": "mcg",
+    "timestamp": 1772436250316
+  },
+  {
+    "type": "click",
+    "selector": "#pt1:_FOr1:1:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::su1",
+    "text": "McGrath RentCorp",
+    "timestamp": 1772436253122
+  },
+  {
+    "type": "click",
+    "selector": "#pt1:_FOr1:1:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::content",
+    "text": "",
+    "timestamp": 1772436255754
+  },
+  {
+    "type": "fill",
+    "selector": "#pt1:_FOr1:1:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::content",
+    "value": "j j",
+    "timestamp": 1772436260895
+  },
+  {
+    "type": "click",
+    "selector": "#pt1:_FOr1:1:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::su0",
+    "text": "J J Transport Inc. 32510 92-0736880   CORPORATION",
+    "timestamp": 1772436262757
+  }
+]

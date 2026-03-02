@@ -1,0 +1,47 @@
+[
+  {
+    "type": "playwright-code",
+    "code": "(async () => { const browser = await chromium.launch({ headless: false })",
+    "rawCode": "(async () => { const browser = await chromium.launch({ headless: false })"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.goto('https://login-ibqwjb-dev1.fa.ocs.oraclecloud.com/oam/server/obrareq.cgi?encquery%3DRtaQA5H%2FBFXLaZPdb2jRsNaUWujNhNHZ%2B%2F5DSd78VXFjNdbNim8VFS1ZF9yj0Mc1%2FWjfxps3M1Or%2F4NKx0PaqplLyQfJfaMNbg7ETSIntrukLZvRFwwcm%2B%2FydkjfIBdyVjrFGvO2RMlO0kLYmmayOZzqt3S8K%2BsQMuwOrE8Z3Os%2FrEsPBLLea3PR7V8yNN2IbsmnoFA16eVPZGvHb5CVo6oY3367RokTPUwgZuseTB0JzcOEOXzDXT7HTwyu38LnjDpDO%2BD95PCTGKNJZB99C%2BY%2FTB0esK26u77%2BgWxvvt9ZN48YQNmtQgwj311fr7h%2FtMe4ARzu34yIVqG0keNMGNg3wZSA1OTb2UIm04drqpbZLCRcDx1A9xzQEP3PP2VWZ60%2BIlblTTbKmHYS52j4yeFrKfVnp3Ncxfo9PiqOZdHRqidKdpZPMpl%2F%2Fx52kwzBwCf8RtUGvZZZtdxsUNopx8DWz0wsTJE9h%2Fd%2FwVtT6qwk%2BA8tWT4HG7hV1voJb6ebgg6i3eD6gIxzYpKPfAM9WDAICqWHJVxMvgAiAsV9Ua%2FL1h%2BEKhX4RTE4wrFEw0%2BpePupM5LmMGGLO4CQvXAy7ojbmdwxsdN0N6ixd3AOX93C3qvkAdSr%2BT2HkiYSMTMdn0msFtjtnzf5nrLDdPVFNP%2FTDy0VN3GofKLB0c8TZ%2Fv04CIJj0FSFTkZHYEomyhuDaAbH3r6ePIkQQzmgAm3kpPTidke%2B7AOGPpBUpFu6hkfjysM9xWw%2BXSpcfBvCcmdh3B2vdBVetYeoiw7B0JbfqhYH3q1%2FkM2inWel2FAvPTZs1cqxbtQinD%2BFcTeBHO7JYhhkcR98FuV%2FnIyY2zM9JrbJ75lW3IknvYtqrS1NHzXmbC99GvET%2B19IwF5aL0xsKalAH%2BvcGBGBhWFIVBoMxZcoxBnEE03UVs3cic4n9tQ0o9oGEeAma2dMCdWBOcuqpAk3o2p0EudN8HT9k3mKAme3NNMelQFrHeid1bWUqiwSJljC3QM5tdAiek%2F0xXb88lnwi%2Fcik3xU0KzVZBoy8fdEfbDB%2BBRR3iKqh%2F5ZC9aLDC1z%2B%2BsVmvmZfgmLog%2BspRzf4p8XT9grJxIyueZcqwpmg2Ng6XOPTwHsEsge8VL6bBDb5veRiVFkTSWWOOH%2Bp7rOp%2Fwm57fkJFpj1mIdLaw8tGqbEJ8KKx5rofhKGgjVL8y2UhGFMU5xayexIheXLPweuxOqT6RXZp%2Bbdw85ZMOFroe97r%2BfixZR6iYUgCQfOp5IKIj3TgkYEmXnSQXcomDgnC0qSOAugsxSYPe2lI4gxhKC51WfpHm%2Bc8ccOf9xOcjlrxGTXPQwkEeBuX4OBKTm%2BW0qQsF1XCX%2Fz4ZcB7JW8V%2BI%2BaIb7eXRW5Yue5zpyZrbNhfYeoJBsd8LukVDbfWdoBLhVWESTEr%2B2Ol8oETD6pJuMpepQMfTzjhLitQTD1jeUMyMfvtx0vzHzBR7mGVy4REDyNCBdqgn8lcVeW5pFpn1803p%2B77KUdOtFOZIybWzXstUoNbpquM5rB8LiPK6QS96SXDberBNKB6h8zkuLdvz4IwOcugsJYN9bq9RWRwpfAvjqsy%2FKGRr5pWt0ur9y07%2B2WcYDRgIfk%2Bgd1P0lhbmA03xzX3plGh6LNbgllBTvfTmW723G7quGHFE9Yvwx%2F43tCLELE0bA8nVg%3D%3D%20agentid%3DOraFusionApp_11AG%20ver%3D1%20crmethod%3D2%26cksum%3D6d58bb38256c1d483522b0e15965939c9c42907b&ECID-Context=1.006J0MxpRlD1baTay9edMG006LEB0005gY%3BkXjE')",
+    "rawCode": "page.goto('https://login-ibqwjb-dev1.fa.ocs.oraclecloud.com/oam/server/obrareq.cgi?encquery%3DRtaQA5H%2FBFXLaZPdb2jRsNaUWujNhNHZ%2B%2F5DSd78VXFjNdbNim8VFS1ZF9yj0Mc1%2FWjfxps3M1Or%2F4NKx0PaqplLyQfJfaMNbg7ETSIntrukLZvRFwwcm%2B%2FydkjfIBdyVjrFGvO2RMlO0kLYmmayOZzqt3S8K%2BsQMuwOrE8Z3Os%2FrEsPBLLea3PR7V8yNN2IbsmnoFA16eVPZGvHb5CVo6oY3367RokTPUwgZuseTB0JzcOEOXzDXT7HTwyu38LnjDpDO%2BD95PCTGKNJZB99C%2BY%2FTB0esK26u77%2BgWxvvt9ZN48YQNmtQgwj311fr7h%2FtMe4ARzu34yIVqG0keNMGNg3wZSA1OTb2UIm04drqpbZLCRcDx1A9xzQEP3PP2VWZ60%2BIlblTTbKmHYS52j4yeFrKfVnp3Ncxfo9PiqOZdHRqidKdpZPMpl%2F%2Fx52kwzBwCf8RtUGvZZZtdxsUNopx8DWz0wsTJE9h%2Fd%2FwVtT6qwk%2BA8tWT4HG7hV1voJb6ebgg6i3eD6gIxzYpKPfAM9WDAICqWHJVxMvgAiAsV9Ua%2FL1h%2BEKhX4RTE4wrFEw0%2BpePupM5LmMGGLO4CQvXAy7ojbmdwxsdN0N6ixd3AOX93C3qvkAdSr%2BT2HkiYSMTMdn0msFtjtnzf5nrLDdPVFNP%2FTDy0VN3GofKLB0c8TZ%2Fv04CIJj0FSFTkZHYEomyhuDaAbH3r6ePIkQQzmgAm3kpPTidke%2B7AOGPpBUpFu6hkfjysM9xWw%2BXSpcfBvCcmdh3B2vdBVetYeoiw7B0JbfqhYH3q1%2FkM2inWel2FAvPTZs1cqxbtQinD%2BFcTeBHO7JYhhkcR98FuV%2FnIyY2zM9JrbJ75lW3IknvYtqrS1NHzXmbC99GvET%2B19IwF5aL0xsKalAH%2BvcGBGBhWFIVBoMxZcoxBnEE03UVs3cic4n9tQ0o9oGEeAma2dMCdWBOcuqpAk3o2p0EudN8HT9k3mKAme3NNMelQFrHeid1bWUqiwSJljC3QM5tdAiek%2F0xXb88lnwi%2Fcik3xU0KzVZBoy8fdEfbDB%2BBRR3iKqh%2F5ZC9aLDC1z%2B%2BsVmvmZfgmLog%2BspRzf4p8XT9grJxIyueZcqwpmg2Ng6XOPTwHsEsge8VL6bBDb5veRiVFkTSWWOOH%2Bp7rOp%2Fwm57fkJFpj1mIdLaw8tGqbEJ8KKx5rofhKGgjVL8y2UhGFMU5xayexIheXLPweuxOqT6RXZp%2Bbdw85ZMOFroe97r%2BfixZR6iYUgCQfOp5IKIj3TgkYEmXnSQXcomDgnC0qSOAugsxSYPe2lI4gxhKC51WfpHm%2Bc8ccOf9xOcjlrxGTXPQwkEeBuX4OBKTm%2BW0qQsF1XCX%2Fz4ZcB7JW8V%2BI%2BaIb7eXRW5Yue5zpyZrbNhfYeoJBsd8LukVDbfWdoBLhVWESTEr%2B2Ol8oETD6pJuMpepQMfTzjhLitQTD1jeUMyMfvtx0vzHzBR7mGVy4REDyNCBdqgn8lcVeW5pFpn1803p%2B77KUdOtFOZIybWzXstUoNbpquM5rB8LiPK6QS96SXDberBNKB6h8zkuLdvz4IwOcugsJYN9bq9RWRwpfAvjqsy%2FKGRr5pWt0ur9y07%2B2WcYDRgIfk%2Bgd1P0lhbmA03xzX3plGh6LNbgllBTvfTmW723G7quGHFE9Yvwx%2F43tCLELE0bA8nVg%3D%3D%20agentid%3DOraFusionApp_11AG%20ver%3D1%20crmethod%3D2%26cksum%3D6d58bb38256c1d483522b0e15965939c9c42907b&ECID-Context=1.006J0MxpRlD1baTay9edMG006LEB0005gY%3BkXjE')"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'User ID' }).click()",
+    "rawCode": "page.getByRole('textbox', { name: 'User ID' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'User ID' }).fill('mgrc-integration')",
+    "rawCode": "page.getByRole('textbox', { name: 'User ID' }).fill('mgrc-integration')"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'Password' }).click()",
+    "rawCode": "page.getByRole('textbox', { name: 'Password' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'Password' }).fill('ATOM#integrate1')",
+    "rawCode": "page.getByRole('textbox', { name: 'Password' }).fill('ATOM#integrate1')"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('button', { name: 'Sign In' }).click()",
+    "rawCode": "page.getByRole('button', { name: 'Sign In' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.locator('td').filter({ hasText: /^Home$/ }).click()",
+    "rawCode": "page.locator('td').filter({ hasText: /^Home$/ }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "})()",
+    "rawCode": "})()"
+  }
+]

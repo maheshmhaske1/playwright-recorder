@@ -1,0 +1,152 @@
+[
+  {
+    "type": "playwright-code",
+    "code": "(async () => { const browser = await chromium.launch({ headless: false })",
+    "rawCode": "(async () => { const browser = await chromium.launch({ headless: false })"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.goto('https://login-ibqwjb-dev1.fa.ocs.oraclecloud.com/oam/server/obrareq.cgi?encquery%3D%2FNuutrscerddYv4I5NK9qMlumFaJ%2FB8R5NzaLQBF3IaCAoQwh7wqC7379Y9dUhFVVsppjoUPsD6g71WGHv5pco28%2BYaFg0h3uMT3Jez%2BqXCKa0S3%2FOeDCHHE4XFEIF5kt9HL6W5Urz5vd94DYWwlPqXfV9QqNlN16jcJ8ttQ2aTgOMhRheWQ3fKNVo6G59lnYI6a6YfFQdr8VgCp7DOwdp0o3b0qqDs%2Fx8K0Ueqwn8l8VSR2reX9GXNGFH8gaCmqwKRPJ2RMHZxb8OWv2B86e9cS4L1iwoKGmswYclxUfpixqwrpazTrFZp457FMV0XgDGABoZiRhZyK5Q%2BCXxPXfCf4bbP69aVP48nyv%2BoPEuzev0NA88ZgGWCjdYCzDfzMUQrax%2F4fLfE%2BOxXEF4TLhaFpUNBF6brp2oyKCM4sf%2BdwK2ep6j712nf%2FNOCLCazVy5ZiStfX54Ui8rY2CCpzJc7LwXctysABCY4B5rlmyb%2B%2FImNGkSTpuhZALvh9yrDdZ45t0UMCP0MNZ4YfARTHj4CSEIVjG2ADt4PTZOjmkp7WvW4sgTBN4Cy2TT0rh153ritUr7sZWvnDEW23bLHIIMGvmuiKI5GvvbHupwVHkfH%2BDFgGYrg%2ByZLFRTQ1zIdGpHgDjoxJFcyXUKtwUKKzDYs%2FRSD5XHQEzbXZiilm0FQA5JR39yGcmo2TXrB9BN0jY%2BNRLdOL41HLZqBGqUKjD3UfvWlGpznaGjLgZZlAtQxGg1oMd3TTW2xMLMNLFOPnEtrDtED1zXhD0ZlR6TqyfhNOKl4lD24TXPK9DehmQnPfLr1%2F0nSWVQBpENdXMmw0tu7BjFknrx5bB%2BFMn9cBCBNBawhzKda0oe2J%2BzGNtacSejNj%2B3Lb%2FEyCn7yEJMRDXivcIwQsOjbu4UrsdGOHNIDUECRRBn50V7RDEhBgRWuraYiZ09%2BmOoaXnvblecR1Vpu7rvD3W6yp352PdoL%2F0E09YEfaVVw%2FOB1bkIRTt6H%2FbeLF3TcGkwOo%2F01xVlhIEcni2qZPHjLQ%2BP9TL4ovMxDSaRE9jVc68qE2omdW%2F0Jopjr5oZaPhq%2Fmz%2FJn8MfxumDwNPcvuO0phJjzeVMknXtzffou%2Bb5zYTIVwRmXTCdQXZoe09eidFDLmJLchsm190IjUKcJJDbZRvSQqX8hFbMPPB5WSJNJWXSLeW3Gvuq6IQn351Y2mtInoCTdUNNZ9qE900H6rUg0x1%2B9Y6KdXC0EAbCngXr0fQrSBInyMNR7PeESPTZlWfliwpneyl7sKXd6yL0WaGHbY6qYbjizYveDeyTNujVd4wA35IDaBobGBQ%2F%2BTIy%2BSNTY9XegBcHjVNzW3CGNz4WO8eTTEyXSJutgaZ6Y%2BiAbXYSzFzgwxQB9iZKq4%2FLnmNIW5mObiiU4pqVCae3oj4YEs3m09E6MpDyTpf3KzilSAalRLfCoqDQZKS5jN4fYnCT5t87cm2%2BiIFGjikfhyxj4CrsXF0UwwWIsjNzPl0ZgktpjBp9S3Sv8E0FMaUNvhUvV5ldTLGtUuPX%2FUjNWqerssFZmKegDnusTb5NU5OotPq8%2BoJvzxFoPse%2FrI67Mnj1g4QlJhH%2Be6BRxC%2BqVs%2F0mweiQb%2Bx1KnsyWzmdK8CMDQ4lgjEaaWwKMtt5i26VoNh9faJ2%2BHCs6LqB3zDDSTQpqg4firppRg%3D%3D%20agentid%3DOraFusionApp_11AG%20ver%3D1%20crmethod%3D2%26cksum%3Df20025323703eeb24f4d9db0449444ae4b3c8ee3&ECID-Context=1.006J0NvFCIL1baTay9edMG006LEB0006C6%3BkXjE')",
+    "rawCode": "page.goto('https://login-ibqwjb-dev1.fa.ocs.oraclecloud.com/oam/server/obrareq.cgi?encquery%3D%2FNuutrscerddYv4I5NK9qMlumFaJ%2FB8R5NzaLQBF3IaCAoQwh7wqC7379Y9dUhFVVsppjoUPsD6g71WGHv5pco28%2BYaFg0h3uMT3Jez%2BqXCKa0S3%2FOeDCHHE4XFEIF5kt9HL6W5Urz5vd94DYWwlPqXfV9QqNlN16jcJ8ttQ2aTgOMhRheWQ3fKNVo6G59lnYI6a6YfFQdr8VgCp7DOwdp0o3b0qqDs%2Fx8K0Ueqwn8l8VSR2reX9GXNGFH8gaCmqwKRPJ2RMHZxb8OWv2B86e9cS4L1iwoKGmswYclxUfpixqwrpazTrFZp457FMV0XgDGABoZiRhZyK5Q%2BCXxPXfCf4bbP69aVP48nyv%2BoPEuzev0NA88ZgGWCjdYCzDfzMUQrax%2F4fLfE%2BOxXEF4TLhaFpUNBF6brp2oyKCM4sf%2BdwK2ep6j712nf%2FNOCLCazVy5ZiStfX54Ui8rY2CCpzJc7LwXctysABCY4B5rlmyb%2B%2FImNGkSTpuhZALvh9yrDdZ45t0UMCP0MNZ4YfARTHj4CSEIVjG2ADt4PTZOjmkp7WvW4sgTBN4Cy2TT0rh153ritUr7sZWvnDEW23bLHIIMGvmuiKI5GvvbHupwVHkfH%2BDFgGYrg%2ByZLFRTQ1zIdGpHgDjoxJFcyXUKtwUKKzDYs%2FRSD5XHQEzbXZiilm0FQA5JR39yGcmo2TXrB9BN0jY%2BNRLdOL41HLZqBGqUKjD3UfvWlGpznaGjLgZZlAtQxGg1oMd3TTW2xMLMNLFOPnEtrDtED1zXhD0ZlR6TqyfhNOKl4lD24TXPK9DehmQnPfLr1%2F0nSWVQBpENdXMmw0tu7BjFknrx5bB%2BFMn9cBCBNBawhzKda0oe2J%2BzGNtacSejNj%2B3Lb%2FEyCn7yEJMRDXivcIwQsOjbu4UrsdGOHNIDUECRRBn50V7RDEhBgRWuraYiZ09%2BmOoaXnvblecR1Vpu7rvD3W6yp352PdoL%2F0E09YEfaVVw%2FOB1bkIRTt6H%2FbeLF3TcGkwOo%2F01xVlhIEcni2qZPHjLQ%2BP9TL4ovMxDSaRE9jVc68qE2omdW%2F0Jopjr5oZaPhq%2Fmz%2FJn8MfxumDwNPcvuO0phJjzeVMknXtzffou%2Bb5zYTIVwRmXTCdQXZoe09eidFDLmJLchsm190IjUKcJJDbZRvSQqX8hFbMPPB5WSJNJWXSLeW3Gvuq6IQn351Y2mtInoCTdUNNZ9qE900H6rUg0x1%2B9Y6KdXC0EAbCngXr0fQrSBInyMNR7PeESPTZlWfliwpneyl7sKXd6yL0WaGHbY6qYbjizYveDeyTNujVd4wA35IDaBobGBQ%2F%2BTIy%2BSNTY9XegBcHjVNzW3CGNz4WO8eTTEyXSJutgaZ6Y%2BiAbXYSzFzgwxQB9iZKq4%2FLnmNIW5mObiiU4pqVCae3oj4YEs3m09E6MpDyTpf3KzilSAalRLfCoqDQZKS5jN4fYnCT5t87cm2%2BiIFGjikfhyxj4CrsXF0UwwWIsjNzPl0ZgktpjBp9S3Sv8E0FMaUNvhUvV5ldTLGtUuPX%2FUjNWqerssFZmKegDnusTb5NU5OotPq8%2BoJvzxFoPse%2FrI67Mnj1g4QlJhH%2Be6BRxC%2BqVs%2F0mweiQb%2Bx1KnsyWzmdK8CMDQ4lgjEaaWwKMtt5i26VoNh9faJ2%2BHCs6LqB3zDDSTQpqg4firppRg%3D%3D%20agentid%3DOraFusionApp_11AG%20ver%3D1%20crmethod%3D2%26cksum%3Df20025323703eeb24f4d9db0449444ae4b3c8ee3&ECID-Context=1.006J0NvFCIL1baTay9edMG006LEB0006C6%3BkXjE')"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'User ID' }).click()",
+    "rawCode": "page.getByRole('textbox', { name: 'User ID' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'User ID' }).fill('mgrc-integration')",
+    "rawCode": "page.getByRole('textbox', { name: 'User ID' }).fill('mgrc-integration')"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'Password' }).click()",
+    "rawCode": "page.getByRole('textbox', { name: 'Password' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'Password' }).fill('ATOM#integrate1')",
+    "rawCode": "page.getByRole('textbox', { name: 'Password' }).fill('ATOM#integrate1')"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('button', { name: 'Sign In' }).click()",
+    "rawCode": "page.getByRole('button', { name: 'Sign In' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('link', { name: 'Home', exact: true }).click()",
+    "rawCode": "page.getByRole('link', { name: 'Home', exact: true }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.locator('.suiicon.flat-tabs-overflow-right-svg > .svg-outline').click()",
+    "rawCode": "page.locator('.suiicon.flat-tabs-overflow-right-svg > .svg-outline').click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.locator('.suiicon.flat-tabs-overflow-right-svg').click()",
+    "rawCode": "page.locator('.suiicon.flat-tabs-overflow-right-svg').click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.locator('.suiicon.flat-tabs-overflow-right-svg').click()",
+    "rawCode": "page.locator('.suiicon.flat-tabs-overflow-right-svg').click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.locator('.suiicon.flat-tabs-overflow-right-svg').click()",
+    "rawCode": "page.locator('.suiicon.flat-tabs-overflow-right-svg').click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('link', { name: 'Payables' }).click()",
+    "rawCode": "page.getByRole('link', { name: 'Payables' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByTitle('Invoices').click()",
+    "rawCode": "page.getByTitle('Invoices').click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('link', { name: 'Tasks' }).click()",
+    "rawCode": "page.getByRole('link', { name: 'Tasks' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('link', { name: 'Create Invoice', exact: true }).click()",
+    "rawCode": "page.getByRole('link', { name: 'Create Invoice', exact: true }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('combobox', { name: 'Business Unit' }).click()",
+    "rawCode": "page.getByRole('combobox', { name: 'Business Unit' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('combobox', { name: 'Business Unit' }).fill('mcg')",
+    "rawCode": "page.getByRole('combobox', { name: 'Business Unit' }).fill('mcg')"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('option', { name: 'McGrath RentCorp' }).click()",
+    "rawCode": "page.getByRole('option', { name: 'McGrath RentCorp' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('combobox', { name: 'Supplier', exact: true }).click()",
+    "rawCode": "page.getByRole('combobox', { name: 'Supplier', exact: true }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('combobox', { name: 'Supplier', exact: true }).fill('j j')",
+    "rawCode": "page.getByRole('combobox', { name: 'Supplier', exact: true }).fill('j j')"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('option', { name: 'J J Transport Inc. 32510 92-' }).click()",
+    "rawCode": "page.getByRole('option', { name: 'J J Transport Inc. 32510 92-' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'Number' }).click()",
+    "rawCode": "page.getByRole('textbox', { name: 'Number' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'Number' }).fill('INV323')",
+    "rawCode": "page.getByRole('textbox', { name: 'Number' }).fill('INV323')"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'Amount' }).click()",
+    "rawCode": "page.getByRole('textbox', { name: 'Amount' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'Amount' }).fill('10')",
+    "rawCode": "page.getByRole('textbox', { name: 'Amount' }).fill('10')"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'Description' }).click()",
+    "rawCode": "page.getByRole('textbox', { name: 'Description' }).click()"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByRole('textbox', { name: 'Description' }).fill('test desc')",
+    "rawCode": "page.getByRole('textbox', { name: 'Description' }).fill('test desc')"
+  },
+  {
+    "type": "playwright-code",
+    "code": "page.getByLabel('Type').selectOption('2')",
+    "rawCode": "page.getByLabel('Type').selectOption('2')"
+  },
+  {
+    "type": "playwright-code",
+    "code": "})()",
+    "rawCode": "})()"
+  }
+]
